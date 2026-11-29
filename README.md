@@ -1,2 +1,3 @@
 # RLC-MyAddon
-A list of all addons that i've made.
+
+**You need [RLC Hub Addon Manager](https://github.com/Dizuyte/RLC-Hub-Addon-Manager) to install these addons.**
