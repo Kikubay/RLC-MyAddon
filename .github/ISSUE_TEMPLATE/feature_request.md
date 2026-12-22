@@ -1,3 +1,4 @@
+---
 name: New Addon Suggestion
 description: Suggest a new addon or feature for RLC-MyAddon
 title: "[Suggestion]: "
@@ -28,3 +29,4 @@ body:
     attributes:
       label: Additional Context
       description: Add any other context, mockups, or references here.
+---
